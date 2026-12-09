@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyMgiI8QGMSkM9roLmwCzprb",
+      "authorship_tag": "ABX9TyM1fkFOgGycC496gBYa7nFW",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -27,32 +27,13 @@
       ]
     },
     {
-      "cell_type": "code",
-      "execution_count": null,
-      "metadata": {
-        "id": "sCersWZqBTXr"
-      },
-      "outputs": [],
+      "cell_type": "markdown",
       "source": [
-        "Part I — Modelling, system identification and validation\n",
-        "To be completed by the end of Week 2.\n",
-        "\n",
-        "Week 1 — Mathematical modelling and experimental planning\n",
-        "Activity 1 — Mathematical formulation\n",
-        "As a starting point, the small-amplitude transverse vibrations of the beam under constant axial tension can be modelled using the Euler–Bernoulli beam equation\n",
-        "\n",
-        "ρA∂2y∂t2+EI∂4y∂x4−T∂2y∂x2=f(x,t).\n",
-        "\n",
-        "Here  y(x,t)  is the transverse displacement,  x∈[0,L]  is the position along the beam,  L  is the beam length,  ρ  is the material density,  A  is the cross-sectional area,  E  is Young's modulus,  I  is the second moment of area,  T  is the axial tension and  f(x,t)  is the applied transverse force per unit length.\n",
-        "\n",
-        "Assume classical inherent damping for the mass-loaded beam and initially assume that the external dashpot is linear and viscous.\n",
-        "\n",
-        "What governing equations and boundary conditions describe the complete beam system before the vibration absorber is introduced? How do the attached masses, rotating unbalance, inherent damping and external dashpot affect these equations? What assumptions are required?\n",
-        "How can the distributed-parameter system be represented by a finite-dimensional, inertia-normalized mathematical model? What are the natural frequencies and spatial mode shapes of the mass-loaded beam, and how can they be represented in modal coordinates?\n",
-        "How many spatial basis functions are sufficient for the intended investigation? What evidence establishes convergence of the relevant natural frequencies, mode shapes and modal coupling at the excitation, measurement and dashpot locations (and at prospective absorber locations)?\n",
-        "Which natural modes can be excited and observed in the available configurations? How does the dashpot location influence the coupling between modes? Are the first two directly excited modes sufficient to represent the response? Under what conditions would a first-mode approximation be adequate?\n",
-        "How can the displacement and acceleration measured by the apparatus be related to the mathematical model?      VMHGVG"
-      ]
+        "DGHFH"
+      ],
+      "metadata": {
+        "id": "jqhyRPZdHih0"
+      }
     }
   ]
 }
